@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For My Best Friend</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+    body { background: linear-gradient(135deg, #ffd6e8, #e0c3ff); color: #333; }
+    header { min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 2rem; }
+    .card { background: white; border-radius: 20px; padding: 2.5rem; max-width: 700px; box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
+    h1 { font-size: 3rem; margin-bottom: 1rem; }
+    h2 { margin: 2rem 0 1rem; }
+    p { line-height: 1.7; font-size: 1.1rem; }
+    .btn { display: inline-block; margin-top: 2rem; padding: 0.8rem 1.6rem; background: #ff6fae; color: white; text-decoration: none; border-radius: 30px; font-weight: bold; transition: 0.3s; }
+    .btn:hover { transform: scale(1.05); background: #ff4f9a; }
+    section { padding: 4rem 2rem; display: flex; justify-content: center; }
+    footer { text-align: center; padding: 2rem; font-size: 0.9rem; opacity: 0.8; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="card">
+      <h1>Hey, Dhayamol 💖</h1>
+      <p>This little website is made just for you, Dhayamol. Because you deserve something as amazing as you are.</p>
+      <a href="#about" class="btn">Scroll Down ✨</a>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="card">
+      <h2>Why You're Special 🌸</h2>
+      <p>
+        You're the kind of person who makes bad days better, laughs louder than everyone else, 
+        and somehow always knows what to say. This site is just a tiny reminder of how appreciated you are.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="card">
+      <h2>Our Friendship 🫶</h2>
+      <p>
+        From inside jokes to random late talks, every moment matters. No matter what happens, 
+        I'm always rooting for you.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="card">
+      <h2>A Message For You 💌</h2>
+      <p>
+        Never forget how strong, kind, and unique you are. The world is better with you in it.
+      </p>
+      <button id="revealBtn" class="btn" style="border:none; cursor:pointer;">Click for a Secret ✨</button>
+      <p id="secretMsg" style="display:none; margin-top:1.5rem; font-size:1.1rem;">
+        Dhayamol 💖 (a.k.a <strong>Mutta Puffs</strong> 😄), you’re incredibly kind, effortlessly funny, 
+        and your love for anime & Japanese culture makes you uniquely awesome 🇯🇵✨<br/><br/>
+        Thank you for being you. I appreciate you more than words can say — from my heart 🫶
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    Made with ❤️ by your best friend
+  </footer>
+
+  <script>
+    const btn = document.getElementById('revealBtn');
+    const msg = document.getElementById('secretMsg');
+    btn.addEventListener('click', () => {
+      msg.style.display = 'block';
+      btn.style.display = 'none';
+    });
+  </script>
+
+</body>
+</html>
